@@ -1,9 +1,9 @@
 ### Users
-Users can sign up, log in and log out.
-Users can listen to songs of artists on the website.
-Users can upload their own songs.(Bonus.. TBD)
-User Profile (TBD)
-User Logout directs users to homepage
+* Users can sign up, log in and log out.
+* Users can listen to songs of artists on the website.
+* Users can upload their own songs.(Bonus.. TBD)
+* User Profile (TBD)
+* User Logout directs users to homepage
 
 ### FullStack Hosting
 Heroku is our cloud PAAS (platform as a service).
