@@ -1,8 +1,8 @@
 ### Users
 Users can sign up, log in and log out.
 Users can listen to songs of artists on the website.
-Users can upload their own songs.
-User Profile (if possible)
+Users can upload their own songs.(Bonus.. TBD)
+User Profile (TBD)
 User Logout directs users to homepage
 
 ### FullStack Hosting
