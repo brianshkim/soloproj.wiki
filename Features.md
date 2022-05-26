@@ -15,8 +15,8 @@ Song, Song name, and artist(s)
 ### Playlists
 Songs can be added to playlists
 
-###WaveForms
+### WaveForms
 Songs will display a waveform
 
-###Continous Play
+### Continous Play
 Songs can replay infinite times.
