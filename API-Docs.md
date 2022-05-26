@@ -5,11 +5,16 @@ An authenticated user can load a playlist, make a playlist, delete a playlist or
 * **DELETE** /api/playlist/
 * **PUT** /api/playlist
 
-### Songs
-An authenticated User can get song(s) from the website database, upload their own song, delete a song, or update a song file
-* **GET** /api/songs
-* **GET** /api/songs/:songId
-* **POST** /api/songs
-* **DELETE** /api/songs/:songId
-* **PUT** /api/songs/:songId
+
+
+
+### Songs(User)
+An authenticated User can get their own song(s) from the website database, upload their own song, delete their own song, or update a song file
+
+* **GET** /api/user/songs/
+* **POST** /api/user/songs
+* **DELETE** /api/user/songs/:songId
+* **PUT** /api/user/songs/:songId
+
+
 
