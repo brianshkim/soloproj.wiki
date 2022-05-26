@@ -1,7 +1,7 @@
 ### Playlists
 An authenticated user can load a playlist, make a playlist, delete a playlist or update a playlist name.
 * **GET** /api/playlist
-* **POST **/api/playlist/
+* **POST** /api/playlist/
 * **DELETE** /api/playlist/
 * **PUT** /api/playlist
 
