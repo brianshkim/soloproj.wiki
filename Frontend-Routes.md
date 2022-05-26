@@ -8,8 +8,8 @@
 * **POST** /signup
 
 ### APP
-* **POST** /search Search
-* **GET** /songs Load songs
-* **GET** /albums Load Albums
+* **POST** /search _Search_
+* **GET** /songs _Load Songs_
+* **GET** /albums _Load Albums_
 
 
