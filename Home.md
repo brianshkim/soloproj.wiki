@@ -1,0 +1,1 @@
+Welcome to the Spectral Waves wiki! [Spectral Waves](soloproj.herokuapp.com) is a clone of the [SoundCloud](soundcloud.com) website which allows you to upload music and listen to many unique and individual artists.
