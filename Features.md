@@ -9,13 +9,14 @@
 Heroku is our cloud PAAS (platform as a service).
 
 ### Add Songs
-CRUD
+## Full CRUD functionality
 * Users can add their own songs.
 * Users can view their songs.
 * Users can edit songs.
 * Users can delete their songs.
 
 ### Playlists
+## Full Crud Functionality
 * Users can make playlists.
 * Users can view their playlists.
 * Users can edit their playlists.
