@@ -1,3 +1,6 @@
+# FullStack Hosting
+Heroku is our cloud PAAS (platform as a service).
+
 # Users
 * Users can sign up, log in and log out.
 * Users can listen to songs of artists on the website.
@@ -5,8 +8,7 @@
 * User Profile (TBD)
 * User Logout directs users to homepage
 
-# FullStack Hosting
-Heroku is our cloud PAAS (platform as a service).
+
 
 # Add Songs
 ## Full CRUD functionality
