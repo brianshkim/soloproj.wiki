@@ -10,13 +10,19 @@ Heroku is our cloud PAAS (platform as a service).
 
 ### Add Songs
 CRUD
-Song, Song name, and artist(s)
+*Users can add their own songs.
+*Users can view their songs.
+*Users can edit songs.
+*Users can delete their songs.
 
 ### Playlists
-Songs can be added to playlists
+*Users can make playlists.
+*Users can view their playlists.
+*Users can edit their playlists.
+*Users can delete their playlists.
 
 ### WaveForms
-Songs will display a waveform
+Songs will display a waveform in a music player
 
 ### Continous Play
 Songs can replay infinite times.
