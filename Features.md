@@ -16,7 +16,7 @@ Heroku is our cloud PAAS (platform as a service).
 * Users can delete their songs.
 
 # Playlists
-## Full Crud Functionality
+## Full CRUD Functionality
 * Users can make playlists.
 * Users can view their playlists.
 * Users can edit their playlists.
